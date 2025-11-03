@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { getFirestore, collection, doc, setDoc, getDocs } from "firebase/firestore";
 import { getStorage, ref, uploadBytes, getDownloadURL } from "firebase/storage";
 import { app } from "@/lib/firebase";
+import Image from "next/image";
 import styles from "./create.module.css";
 
 export default function CreateStoryPage() {
@@ -57,7 +58,7 @@ export default function CreateStoryPage() {
       }
     };
     fetchFolders();
-  }, [username]);
+  }, [username, db]); // added db to dependencies
 
   // 🔹 Step 1 handler
   const handleStep1 = (e) => {
@@ -133,10 +134,10 @@ export default function CreateStoryPage() {
 
       {step === 1 && (
         <form onSubmit={handleStep1} className={styles.form}>
-          <h2>Step 1: Inkuru y'ingenzi</h2>
+          <h2>Step 1: Inkuru y&apos;ingenzi</h2>
           <input
             type="text"
-            placeholder="Umutwe w'inkuru"
+            placeholder="Umutwe w&apos;inkuru"
             value={title}
             onChange={(e) => setTitle(e.target.value)}
             className={styles.input}
