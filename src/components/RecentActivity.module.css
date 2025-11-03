@@ -1,0 +1,84 @@
+/* Container */
+.recentActivity {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+}
+
+/* Section title */
+.title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #111827;
+}
+
+/* List styling */
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Individual activity item */
+.item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #e5e7eb;
+  transition: background 0.2s ease;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.item:hover {
+  background-color: #f3f4f6;
+}
+
+/* Date styling */
+.date {
+  font-weight: 500;
+  color: #6b7280;
+  margin-right: 5px;
+  min-width: 100px; /* aligns dates */
+}
+
+/* Description styling */
+.description {
+  color: #374151;
+  flex: 1;
+}
+
+/* === Mobile adjustments === */
+@media (max-width: 768px) {
+  .recentActivity {
+    padding: 15px;
+  }
+
+  .title {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+  }
+
+  .item {
+    padding: 8px;
+    font-size: 0.9rem;
+  }
+
+  .date {
+    min-width: 80px;
+    font-size: 0.85rem;
+  }
+
+  .description {
+    font-size: 0.9rem;
+  }
+}

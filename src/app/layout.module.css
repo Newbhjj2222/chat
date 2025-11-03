@@ -1,0 +1,88 @@
+
+/* Container wose */
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  position: relative;
+  padding-top: 60px;  /* Height ya header */
+  padding-bottom: 50px; /* Height ya footer */
+}
+
+/* Header fixed hejuru */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background-color: #3498db;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 25px;
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Menu icon */
+.menuIcon {
+  cursor: pointer;
+}
+
+/* Dropdown menu */
+.nav {
+  position: absolute;
+  top: 60px; /* irenze header */
+  right: 25px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  padding: 10px 15px;
+}
+
+.nav a {
+  color: #333;
+  text-decoration: none;
+  padding: 8px 0;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.nav a:hover {
+  color: #3498db;
+}
+
+/* Main content */
+.main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Footer fixed hasi */
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 50px;
+  background-color: #f0f0f0;
+  text-align: center;
+  line-height: 50px;
+  font-size: 14px;
+  color: #555;
+  z-index: 1000;
+}

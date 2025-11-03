@@ -1,0 +1,126 @@
+.postsContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 1.5rem;
+  padding-bottom: 2rem;
+}
+
+.postCard {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.04);
+  transition: all 0.25s ease;
+}
+
+.postCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+}
+
+.postCard h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.postImage {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 0.75rem;
+}
+
+.postCard p {
+  font-size: 0.95rem;
+  color: #4b5563;
+  line-height: 1.5;
+  margin-bottom: 0.75rem;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.75rem;
+}
+
+.editBtn,
+.deleteBtn {
+  flex: 1;
+  padding: 0.5rem 0.8rem;
+  font-size: 0.9rem;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.25s ease;
+}
+
+.editBtn {
+  background-color: #2563eb;
+  color: #ffffff;
+  margin-right: 0.5rem;
+}
+
+.editBtn:hover {
+  background-color: #1d4ed8;
+}
+
+.deleteBtn {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+.deleteBtn:hover {
+  background-color: #b91c1c;
+}
+
+/* Comments section */
+.commentsSection {
+  background: #f3f4f6;
+  border-radius: 8px;
+  padding: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.commentItem {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0.4rem 0;
+  font-size: 0.9rem;
+}
+
+.commentItem:last-child {
+  border-bottom: none;
+}
+.postStats {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 0.75rem;
+}
+
+.postStats span {
+  display: flex;
+  align-items: center;
+}
+
+/* Comments section */
+.commentsSection {
+  background: #f3f4f6;
+  border-radius: 8px;
+  padding: 0.75rem;
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+}
+
+.commentItem {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0.4rem 0;
+}
+
+.commentItem:last-child {
+  border-bottom: none;
+}

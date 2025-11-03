@@ -1,0 +1,51 @@
+/* Header container */
+.header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 20px;
+  flex-wrap: wrap; /* allows wrapping on small screens */
+}
+
+/* Title styling */
+.title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Profile section */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+  color: #374151;
+  padding: 5px 10px;
+  background-color: #f3f4f6;
+  border-radius: 8px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 15px;
+    margin-top: 70px;
+  }
+
+  .title {
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+  }
+
+  .profile {
+    font-size: 0.9rem;
+    padding: 4px 8px;
+  }
+}

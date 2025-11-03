@@ -1,0 +1,99 @@
+/* Sidebar container */
+.sidebar {
+  width: 250px;
+  background-color: #1f2937;
+  color: #fff;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* Header: logo + menu icon */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo styling */
+.logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* Menu icon hidden by default (desktop) */
+.menuIcon {
+  display: none;
+  cursor: pointer;
+}
+
+/* Navigation links container */
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+  padding: 0;
+  list-style: none;
+}
+
+/* List item styling */
+.links li {
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.links li:hover {
+  background-color: #374151; /* dark gray hover */
+}
+
+/* Link text styling */
+.links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  display: block;
+}
+
+/* === Mobile styles === */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    padding: 10px 20px;
+    position: fixed;
+  }
+
+  /* Show menu icon on mobile */
+  .menuIcon {
+    display: flex;
+    align-items: center;
+  }
+
+  /* Links hidden by default on mobile */
+  .links {
+    display: none;
+    flex-direction: column;
+    margin-top: 10px;
+  }
+
+  /* Show links when sidebar is open */
+  .sidebar.open .links {
+    display: flex;
+  }
+
+  .links li {
+    padding: 10px 15px;
+    border-radius: 6px;
+  }
+
+  .links li:hover {
+    background-color: #4b5563; /* slightly lighter hover for mobile */
+  }
+}
